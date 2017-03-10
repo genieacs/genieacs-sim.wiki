@@ -1,6 +1,4 @@
-This guide will focus on installing genieacs-sim on Ubuntu 16.04. In the future we will write guides to install it on Debian, Raspbian, CentOS...
-
-We will install all in the current user's home directory
+This guide will focus on installing genieacs-sim on Ubuntu 16.04. No matter if it is a Server or a Desktop version.
 
 # Installing Node.js
 
@@ -14,8 +12,16 @@ In [package.json](https://github.com/zaidka/genieacs-sim/blob/master/package.jso
 
 # Installing genieacs-sim
 
+As the [README.json](https://github.com/zaidka/genieacs-sim/blob/master/README.md) suggests,
+
     git clone https://github.com/zaidka/genieacs-sim.git
     cd genieacs-sim
     npm install
     
+Then, all is explained when you perform:
 
+    ./genieacs-sim --help
+
+But, a simple example would be
+
+    ./genieacs-sim -u http://your.server:PORT/ -p 100 #This way, we will simulate 100 devices.
