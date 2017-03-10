@@ -24,4 +24,6 @@ Then, all is explained when you type:
 
 But, a simple example would be:
 
-    ./genieacs-sim -u http://your.server:PORT/ -p 100 #This way, we will simulate 100 devices.
+    ./genieacs-sim -u http://your.server:PORT/ -p 100
+
+This way, we will simulate 100 devices, connecting to a remote ACS Server.
