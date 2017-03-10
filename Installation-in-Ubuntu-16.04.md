@@ -18,10 +18,10 @@ As the [README.json](https://github.com/zaidka/genieacs-sim/blob/master/README.m
     cd genieacs-sim
     npm install
     
-Then, all is explained when you perform:
+Then, all is explained when you type:
 
     ./genieacs-sim --help
 
-But, a simple example would be
+But, a simple example would be:
 
     ./genieacs-sim -u http://your.server:PORT/ -p 100 #This way, we will simulate 100 devices.
